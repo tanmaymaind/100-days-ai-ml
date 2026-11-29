@@ -27,3 +27,4 @@ matplotlib, and scikit-learn along the way.
 | 10 | [Exploratory Data Analysis: Student Performance](day-10-eda-student-performance/) ✅ | Data visualisation/EDA, distributions, correlation, outliers |
 | 11 | [Random Forest Classifier from Scratch](day-11-random-forest-from-scratch/) ✅ | Supervised learning, ensemble, bagging, OOB error |
 | 12 | [TF-IDF Document Search from Scratch](day-12-tfidf-document-search/) ✅ | NLP basics, TF-IDF, cosine similarity, ranking |
+| 13 | [K-Nearest Neighbours from Scratch](day-13-knn-from-scratch/) ✅ | Supervised learning, lazy learning, Euclidean distance, bias–variance trade-off |
