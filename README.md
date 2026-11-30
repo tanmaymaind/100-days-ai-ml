@@ -28,3 +28,4 @@ matplotlib, and scikit-learn along the way.
 | 11 | [Random Forest Classifier from Scratch](day-11-random-forest-from-scratch/) ✅ | Supervised learning, ensemble, bagging, OOB error |
 | 12 | [TF-IDF Document Search from Scratch](day-12-tfidf-document-search/) ✅ | NLP basics, TF-IDF, cosine similarity, ranking |
 | 13 | [K-Nearest Neighbours from Scratch](day-13-knn-from-scratch/) ✅ | Supervised learning, lazy learning, Euclidean distance, bias–variance trade-off |
+| 14 | [Support Vector Machine from Scratch](day-14-svm-from-scratch/) ✅ | Supervised learning, max-margin hyperplane, hinge loss, subgradient descent, support vectors |
