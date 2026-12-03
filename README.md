@@ -31,3 +31,4 @@ matplotlib, and scikit-learn along the way.
 | 14 | [Support Vector Machine from Scratch](day-14-svm-from-scratch/) ✅ | Supervised learning, max-margin hyperplane, hinge loss, subgradient descent, support vectors |
 | 15 | [DBSCAN Clustering from Scratch](day-15-dbscan-from-scratch/) ✅ | Unsupervised learning, density-based clustering, core/border/noise points, eps sensitivity |
 | 16 | [Gradient Boosting Regressor from Scratch](day-16-gradient-boosting-from-scratch/) ✅ | Supervised learning, ensemble, residual fitting, learning rate vs number of trees |
+| 17 | [Q-Learning from Scratch](day-17-q-learning-gridworld/) ✅ | Reinforcement learning basics, TD error, epsilon-greedy exploration, optimal policy |
