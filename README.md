@@ -32,3 +32,4 @@ matplotlib, and scikit-learn along the way.
 | 15 | [DBSCAN Clustering from Scratch](day-15-dbscan-from-scratch/) ✅ | Unsupervised learning, density-based clustering, core/border/noise points, eps sensitivity |
 | 16 | [Gradient Boosting Regressor from Scratch](day-16-gradient-boosting-from-scratch/) ✅ | Supervised learning, ensemble, residual fitting, learning rate vs number of trees |
 | 17 | [Q-Learning from Scratch](day-17-q-learning-gridworld/) ✅ | Reinforcement learning basics, TD error, epsilon-greedy exploration, optimal policy |
+| 18 | [Matrix Factorization Recommender System from Scratch](day-18-matrix-factorization-recommender/) ✅ | Recommender systems, collaborative filtering, SGD, latent factors, rank selection |
