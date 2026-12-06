@@ -34,3 +34,4 @@ matplotlib, and scikit-learn along the way.
 | 17 | [Q-Learning from Scratch](day-17-q-learning-gridworld/) ✅ | Reinforcement learning basics, TD error, epsilon-greedy exploration, optimal policy |
 | 18 | [Matrix Factorization Recommender System from Scratch](day-18-matrix-factorization-recommender/) ✅ | Recommender systems, collaborative filtering, SGD, latent factors, rank selection |
 | 19 | [Bayesian A/B Testing from Scratch](day-19-bayesian-ab-test/) ✅ | Statistics, Beta-Binomial conjugate prior, posterior sampling, credible intervals, expected loss |
+| 20 | [Convolutional Neural Network from Scratch](day-20-cnn-from-scratch/) ✅ | Deep learning basics, convolution (im2col), max-pooling, backprop through a CNN, softmax + cross-entropy |
