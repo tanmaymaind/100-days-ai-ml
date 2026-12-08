@@ -36,3 +36,4 @@ matplotlib, and scikit-learn along the way.
 | 19 | [Bayesian A/B Testing from Scratch](day-19-bayesian-ab-test/) ✅ | Statistics, Beta-Binomial conjugate prior, posterior sampling, credible intervals, expected loss |
 | 20 | [Convolutional Neural Network from Scratch](day-20-cnn-from-scratch/) ✅ | Deep learning basics, convolution (im2col), max-pooling, backprop through a CNN, softmax + cross-entropy |
 | 21 | [Gaussian Mixture Model from Scratch](day-21-gmm-from-scratch/) ✅ | Unsupervised learning, EM algorithm, soft clustering, full-covariance Gaussians, log-likelihood |
+| 22 | [Word2Vec (Skip-gram with Negative Sampling) from Scratch](day-22-word2vec-from-scratch/) ✅ | NLP basics, word embeddings, negative sampling, cosine similarity, small-data limits |
