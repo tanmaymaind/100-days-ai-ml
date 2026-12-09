@@ -37,3 +37,4 @@ matplotlib, and scikit-learn along the way.
 | 20 | [Convolutional Neural Network from Scratch](day-20-cnn-from-scratch/) ✅ | Deep learning basics, convolution (im2col), max-pooling, backprop through a CNN, softmax + cross-entropy |
 | 21 | [Gaussian Mixture Model from Scratch](day-21-gmm-from-scratch/) ✅ | Unsupervised learning, EM algorithm, soft clustering, full-covariance Gaussians, log-likelihood |
 | 22 | [Word2Vec (Skip-gram with Negative Sampling) from Scratch](day-22-word2vec-from-scratch/) ✅ | NLP basics, word embeddings, negative sampling, cosine similarity, small-data limits |
+| 23 | [Time Series Forecasting: Holt-Winters Exponential Smoothing from Scratch](day-23-time-series-holt-winters/) ✅ | Statistics/time series, exponential smoothing, trend & seasonality, grid search, train/val/test split in time order |
