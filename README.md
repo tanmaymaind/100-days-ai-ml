@@ -40,3 +40,4 @@ matplotlib, and scikit-learn along the way.
 | 23 | [Time Series Forecasting: Holt-Winters Exponential Smoothing from Scratch](day-23-time-series-holt-winters/) ✅ | Statistics/time series, exponential smoothing, trend & seasonality, grid search, train/val/test split in time order |
 | 24 | [PageRank from Scratch](day-24-pagerank-from-scratch/) ✅ | Graph algorithms, Google matrix, power iteration, eigenvector, dangling nodes |
 | 25 | [Hidden Markov Model from Scratch](day-25-hidden-markov-model-from-scratch/) ✅ | Sequence models, forward algorithm, Viterbi decoding, log-space dynamic programming |
+| 26 | [Genetic Algorithm for the Travelling Salesman Problem](day-26-genetic-algorithm-tsp/) ✅ | Optimization, evolutionary algorithms, tournament selection, ordered crossover, mutation, elitism |
