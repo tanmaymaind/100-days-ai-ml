@@ -41,3 +41,4 @@ matplotlib, and scikit-learn along the way.
 | 24 | [PageRank from Scratch](day-24-pagerank-from-scratch/) ✅ | Graph algorithms, Google matrix, power iteration, eigenvector, dangling nodes |
 | 25 | [Hidden Markov Model from Scratch](day-25-hidden-markov-model-from-scratch/) ✅ | Sequence models, forward algorithm, Viterbi decoding, log-space dynamic programming |
 | 26 | [Genetic Algorithm for the Travelling Salesman Problem](day-26-genetic-algorithm-tsp/) ✅ | Optimization, evolutionary algorithms, tournament selection, ordered crossover, mutation, elitism |
+| 27 | [A* Pathfinding from Scratch](day-27-astar-pathfinding-from-scratch/) ✅ | Search algorithms, heuristic (Manhattan distance), admissible heuristic, weighted A* speed–optimality trade-off |
