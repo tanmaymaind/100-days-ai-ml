@@ -45,3 +45,4 @@ matplotlib, and scikit-learn along the way.
 | 28 | [Isolation Forest from Scratch](day-28-isolation-forest-from-scratch/) ✅ | Anomaly detection with random cuts, ROC-AUC, precision and recall |
 | 29 | [Polynomial Regression and Overfitting](day-29-polynomial-regression-overfitting/) ✅ | Supervised learning, polynomial degree, underfitting vs overfitting, train/test error |
 | 30 | [Apriori Association Rules from Scratch](day-30-apriori-association-rules/) ✅ | Unsupervised learning, market basket analysis, support, confidence, lift |
+| 31 | [Ridge Regression from Scratch](day-31-ridge-regression-from-scratch/) ✅ | Supervised learning, regularization, lambda penalty, stable weights |
