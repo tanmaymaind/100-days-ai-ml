@@ -47,3 +47,4 @@ matplotlib, and scikit-learn along the way.
 | 30 | [Apriori Association Rules from Scratch](day-30-apriori-association-rules/) ✅ | Unsupervised learning, market basket analysis, support, confidence, lift |
 | 31 | [Ridge Regression from Scratch](day-31-ridge-regression-from-scratch/) ✅ | Supervised learning, regularization, lambda penalty, stable weights |
 | 32 | [Hierarchical Clustering from Scratch](day-32-hierarchical-clustering-from-scratch/) ✅ | Unsupervised learning, agglomerative clustering, single/complete/average linkage |
+| 33 | [Digit Recognition with Template Matching](day-33-digit-template-matching/) ✅ | Computer vision basics, template matching, Hamming distance, noise robustness |
