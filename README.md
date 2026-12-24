@@ -50,3 +50,4 @@ matplotlib, and scikit-learn along the way.
 | 33 | [Digit Recognition with Template Matching](day-33-digit-template-matching/) ✅ | Computer vision basics, template matching, Hamming distance, noise robustness |
 | 34 | [Estimate Pi with Monte Carlo Simulation](day-34-monte-carlo-pi-estimation/) ✅ | Statistics/probability, Monte Carlo simulation, law of large numbers |
 | 35 | [ROC Curve and AUC from Scratch](day-35-roc-curve-from-scratch/) ✅ | Model evaluation, threshold trade-off, TPR/FPR, AUC, Youden's J |
+| 36 | [Sentiment Analysis with Bag of Words](day-36-sentiment-analysis-bag-of-words/) ✅ | NLP basics, bag of words, word counting, train/test accuracy |
