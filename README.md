@@ -52,3 +52,4 @@ matplotlib, and scikit-learn along the way.
 | 35 | [ROC Curve and AUC from Scratch](day-35-roc-curve-from-scratch/) ✅ | Model evaluation, threshold trade-off, TPR/FPR, AUC, Youden's J |
 | 36 | [Sentiment Analysis with Bag of Words](day-36-sentiment-analysis-bag-of-words/) ✅ | NLP basics, bag of words, word counting, train/test accuracy |
 | 37 | [Perceptron from Scratch](day-37-perceptron-from-scratch/) ✅ | Deep learning basics, single neuron, decision line, linearly separable data |
+| 38 | [Linear Discriminant Analysis (LDA) from Scratch](day-38-lda-from-scratch/) ✅ | Supervised learning, class separation, projection to 1D, scatter matrix |
