@@ -53,3 +53,4 @@ matplotlib, and scikit-learn along the way.
 | 36 | [Sentiment Analysis with Bag of Words](day-36-sentiment-analysis-bag-of-words/) ✅ | NLP basics, bag of words, word counting, train/test accuracy |
 | 37 | [Perceptron from Scratch](day-37-perceptron-from-scratch/) ✅ | Deep learning basics, single neuron, decision line, linearly separable data |
 | 38 | [Linear Discriminant Analysis (LDA) from Scratch](day-38-lda-from-scratch/) ✅ | Supervised learning, class separation, projection to 1D, scatter matrix |
+| 39 | [Image Compression with SVD from Scratch](day-39-svd-image-compression/) ✅ | Computer vision basics, SVD, rank, storage vs error trade-off |
