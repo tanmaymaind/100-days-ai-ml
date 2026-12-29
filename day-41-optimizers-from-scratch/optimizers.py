@@ -103,5 +103,6 @@ plt.grid(True, alpha=0.3)
 plt.tight_layout()
 
 folder = os.path.dirname(os.path.abspath(__file__))
-plt.savefig(os.path.join(folder, "loss_curve.svg"))
+plt.rcParams["svg.hashsalt"] = "day41"
+plt.savefig(os.path.join(folder, "loss_curve.svg"), metadata={"Date": None})
 print("Saved loss_curve.svg")
