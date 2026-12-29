@@ -55,3 +55,4 @@ matplotlib, and scikit-learn along the way.
 | 38 | [Linear Discriminant Analysis (LDA) from Scratch](day-38-lda-from-scratch/) ✅ | Supervised learning, class separation, projection to 1D, scatter matrix |
 | 39 | [Image Compression with SVD from Scratch](day-39-svd-image-compression/) ✅ | Computer vision basics, SVD, rank, storage vs error trade-off |
 | 40 | [K-Fold Cross Validation from Scratch](day-40-kfold-cross-validation/) ✅ | Model evaluation, 5 folds, mean accuracy, picking k for KNN |
+| 41 | [Gradient Descent vs Momentum vs Adam from Scratch](day-41-optimizers-from-scratch/) ✅ | Deep learning basics, optimizers, learning rate, momentum, Adam |
